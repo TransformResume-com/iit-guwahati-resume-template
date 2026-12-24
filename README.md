@@ -10,6 +10,14 @@
 
 An A4 resume for IIT Guwahati students and graduates applying for campus placements and internships. It has a header with a logo, an education table, and sections for experience, projects, skills, key courses, positions of responsibility and achievements.
 
+## Who this is for
+
+Students and graduates of IIT Guwahati Official writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+IIT Guwahati Official resume template, IIT Guwahati Official resume, IIT Guwahati Official CV, A4 resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
