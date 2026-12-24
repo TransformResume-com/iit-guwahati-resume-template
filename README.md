@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-guwahati-resume-template?ref=github)
 
-![IIT Guwahati Official Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1e7f2-6aa2-761f-a3f1-a062262e1ac6/1795004692768.webp)
+![IIT Guwahati Official Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1e7f2-6aa2-761f-a3f1-a062262e1ac6/1798120850401.webp)
 
 [Download the sample PDF](iit-guwahati-resume-template.pdf)
 
